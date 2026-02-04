@@ -1,3 +1,53 @@
 {
-  "posts": []
+  "users": [
+    {
+      "id": "001",
+      "login": "nikita",
+      "pssword": "qwerty123",
+      "registerDate": "2026-06-06",
+      "roleId": "i12"
+    }
+  ],
+  "roles": [
+    {
+      "id": "i12",
+      "name": "admin"
+    },
+    {
+      "id": "i13",
+      "name": "user"
+    }
+  ],
+  "posts": [
+    {
+      "id": "ip12",
+      "title": "Первый пост",
+      "imgUrl": "https://fastly.picsum.photos/id/689/280/150.jpg?hmac=l9256ABzquQMVTdL81zMDJxd3IHXxAq41TPCuRcpJd8",
+      "content": "Начало работы этого блога",
+      "publishedDate": "2026-06-06"
+    },
+    {
+      "id": "ip13",
+      "title": "Второй пост",
+      "imgUrl": "https://fastly.picsum.photos/id/206/280/150.jpg?hmac=UpNBnyZh3wPjQzBEIGlMRxLoeo0EsPovdqsxsPx1B18",
+      "content": "Тестовый второй пост",
+      "publishedDate": "2026-06-06"
+    }
+  ],
+  "comments": [
+    {
+      "id": "ic12",
+      "autorId": "001",
+      "postId": "ip12",
+      "content": "Комментарий к первому посту",
+      "publishedDate": "2026-06-06"
+    },
+    {
+      "id": "ic13",
+      "autorId": "001",
+      "postId": "ip13",
+      "content": "Комментарий к второму посту",
+      "publishedDate": "2026-06-06"
+    }
+  ]
 }

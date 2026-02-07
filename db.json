@@ -3,7 +3,7 @@
     {
       "id": "001",
       "login": "nikita",
-      "pssword": "qwerty123",
+      "password": "qwerty123",
       "registerDate": "2026-06-06",
       "roleId": "i12"
     }
@@ -16,6 +16,10 @@
     {
       "id": "i13",
       "name": "user"
+    },
+    {
+      "id": "i14",
+      "name": "moderator"
     }
   ],
   "posts": [
@@ -37,14 +41,14 @@
   "comments": [
     {
       "id": "ic12",
-      "autorId": "001",
+      "authorId": "001",
       "postId": "ip12",
       "content": "Комментарий к первому посту",
       "publishedDate": "2026-06-06"
     },
     {
       "id": "ic13",
-      "autorId": "001",
+      "authorId": "001",
       "postId": "ip13",
       "content": "Комментарий к второму посту",
       "publishedDate": "2026-06-06"

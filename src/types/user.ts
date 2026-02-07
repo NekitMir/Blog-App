@@ -5,3 +5,10 @@ export type User = {
   registerDate: number | string
   roleId: string 
 }
+
+export type CreateUser = {
+  login: string
+  password: string,
+  registerDate: string | number
+  roleId: string
+}
